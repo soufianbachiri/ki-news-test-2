@@ -1,116 +1,136 @@
 {
-  "updated": "2026-11-30T16:25:47.288Z",
+  "updated": "2026-12-07T16:32:11.155Z",
   "total_fetched": 112,
   "articles": [
     {
-      "title": "KI-Risiken: Zurich warnt vor einer neuen Gefahr für die Versicherbarkeit",
-      "link": "https://www.versicherungsbote.de/id/4953281/KI-Risiken-Zurich-warnt-vor-einer-neuen-Gefahr-fuer-die-Versicherbarkeit/",
-      "image": "https://www.versicherungsbote.de/content.4953281.images.drzdj.Risikohinweis-im-digitalen-Denkraum.578x264.jpeg",
-      "excerpt": "KI-Systeme können gleichzeitig versagen, obwohl sie von unterschiedlichen Anbietern stammen. Für Versicherer entstehen dadurch schwer kalkulierbare Kumulrisiken. Eine Studie von Zurich und der Universität St. Gallen zeigt, wann KI-Risiken systemisch ",
-      "date": "2026-11-30T05:12:00.000Z",
+      "title": "Hohe Kursverluste: Asiens Börsen rüsten sich für den nächsten KI-Crash",
+      "link": "https://www.faz.net/aktuell/finanzen/ki-absturz-an-asiens-boersen-seoul-ruestet-sich-mit-strengeren-regeln-accg-201750914.html",
+      "image": "https://media0.faz.net/image/94e411a95286/w6144h3456x0y614/202612/99c1bea9-9f16-477e-97b4-879dbbce1abb/boersenhaendler-in-einem.webp",
+      "excerpt": "Die Skepsis zum weiteren Ausbau der Künstlichen Intelligenz hat an den Börsen in Seoul und Tokio viele Kurse abrutschen lassen. Strengere Regeln sollen einen weiteren Absturz verhindern.",
+      "date": "2026-12-07T11:52:28.000Z",
+      "source": "FAZ Finanzen",
+      "category": "Finance & Banking",
+      "score": 25
+    },
+    {
+      "title": "um 25 Basispunkte: Analysten erwarten Zinserhöhung der US-Notenbank",
+      "link": "https://www.faz.net/aktuell/finanzen/fed-zinsentscheid-analysten-erwarten-erhoehung-um-25-basispunkte-accg-201751660.html",
+      "image": "https://media0.faz.net/image/11f7b956c7e0/w2000h1125x0y72/202610/b4e27523-7386-4fb9-a201-5eb5fc833771/marktbeobachter-gehen-davon.webp",
+      "excerpt": "Neben den Nachrichten um KI-Chipkonzern Nvidia blicken Anleger auf die kommende Zinsentscheidung der Fed. Analysten erwarten, dass die Zinsen um 25 Basispunkte angehoben werden.",
+      "date": "2026-12-07T13:47:01.000Z",
+      "source": "FAZ Finanzen",
+      "category": "Finance & Banking",
+      "score": 24
+    },
+    {
+      "title": "Risiken einer ausschließlich KI-gestützten Bestands- und Firmenbewertung",
+      "link": "https://www.versicherungsbote.de/id/4953503/Risiken-einer-ausschliesslich-KI-gestuetzten-Bestands--und-Firmenbewertung/",
+      "image": "https://www.versicherungsbote.de/content.4953503.images.bxlot.KI-und-Risiko-im-Gleichgewicht.578x264.jpeg",
+      "excerpt": "Künstliche Intelligenz verspricht schnelle Antworten auf komplexe Fragen. Auch bei der Bewertung von Versicherungsmaklerbeständen und Maklerunternehmen wird KI teilweise schon eingesetzt. Doch wer seinen Unternehmenswert allein von ChatGPT und Co. be",
+      "date": "2026-12-07T05:07:00.000Z",
       "source": "Versicherungsbote",
       "category": "Finance & Banking",
-      "score": 10
+      "score": 23
     },
     {
-      "title": "KI-gestütztes Sales Forecasting: So bauen Sie präzise Umsatzprognosen auf",
-      "link": "https://blog.hubspot.de/sales/ki-gestuetztes-sales-forecasting",
-      "image": "",
-      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/sales/ki-gestuetztes-sales-forecasting\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/Germany/Blog_images/ki-gestuetztes-sales-forecasting-hero.png",
-      "date": "2026-10-01T07:11:17.000Z",
-      "source": "HubSpot Sales",
-      "category": "Marketing, Vertrieb & Service",
-      "score": 10
-    },
-    {
-      "title": "So erstellen Sie eine KI-Wissensdatenbank, die wirklich funktioniert",
-      "link": "https://blog.hubspot.de/service/ki-wissensdatenbank",
-      "image": "",
-      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/service/ki-wissensdatenbank\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/ai-knowledge-base-1-20241115-4080442.webp\" alt=\"woman looks up informati",
-      "date": "2026-08-25T10:33:55.000Z",
-      "source": "HubSpot Service",
-      "category": "Marketing, Vertrieb & Service",
-      "score": 10
-    },
-    {
-      "title": "Amazon will Nvidias KI-Beschleunigern Konkurrenz machen",
-      "link": "https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/7/7/9/about-amazon-hero-aws-trainium-3-2-8d6f7f7c6fd1095b.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "AWS verkauft ab Ende 2027 eigene KI-Chips an externe Kunden. Um attraktiver zu werden, will das Unternehmen bei Software aufholen.",
-      "date": "2026-11-30T15:42:00.000Z",
-      "source": "Heise Online",
-      "category": "KI & Tech",
-      "score": 9
-    },
-    {
-      "title": "AWS Quick: Amazon stellt eigene Bürosoftware mit KI-Agenten vor",
-      "link": "https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html",
-      "image": "",
-      "excerpt": "Mit Quick Docs, Quick Sheets und Quick Slides geht Amazon in Konkurrenz zu Microsofts Office-Produkten. KI-Agenten sollen die Arbeit erleichtern. ( a href= https://www.golem.de/specials/aws/ AWS /a , a href= https://www.golem.de/specials/officesuite/",
-      "date": "2026-11-30T15:34:10.000Z",
-      "source": "Golem.de",
-      "category": "KI & Tech",
-      "score": 9
-    },
-    {
-      "title": "Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger",
-      "link": "https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/2/5/6/shutterstock_2618113559-d86be80e5ff39b67.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "Viele Beschäftigte im Euroraum nutzen KI bei der Arbeit. Schwache Investitionen könnten Europa laut EZB abhängiger von ausländischer KI-Technik machen.",
-      "date": "2026-11-30T14:34:00.000Z",
-      "source": "Heise Online",
-      "category": "KI & Tech",
-      "score": 9
-    },
-    {
-      "title": "AWS baut eigene Office-Apps für KI-Agenten",
-      "link": "https://www.heise.de/news/AWS-baut-eigene-Office-Apps-fuer-KI-Agenten-11542936.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/6/1/4/AWS-Agenten-8eb81db807558417.png?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "AWS erweitert Quick um Docs, Sheets und Slides. KI-Agenten arbeiten künftig direkt in Dokumenten mit und reagieren auf Datenänderungen.",
-      "date": "2026-11-30T13:46:00.000Z",
-      "source": "Heise Online",
-      "category": "KI & Tech",
-      "score": 9
-    },
-    {
-      "title": "Y Combinator macht Ausnahme: Diese Ex-US-Regierungsbeamten bekommen Millionen für ihr Startup",
-      "link": "https://www.businessinsider.de/gruenderszene/keine-bewerbung-kein-accelerator-programm-wie-diese-gruender-an-y-combinator-geld-kamen/f0d6p2q/",
-      "image": "https://assets.businessinsider.de/1/FbJk9oBD2h0dHBzOi8vdnNzcWcuY2RuLmltYWdlcy5yaW5ncHVibGlzaGluZy5jb20vMS96ZUtrOW1jYUhSMGNITTZMeTkyYzNOeFp5NWpaRzR1YVcxaFoyVnpMbkpwYm1kd2RXSnNhWE5vYVc1bkxtTnZiUzh4THpsSFRHczViRWRoU0ZJd1kwaE5Oa3g1T1haWk1sSjFURzFXTVV3elFqRmlTRTVxWWxoTmRsUlZVa0pZZVRnelRWZEZNRTlFYkdoT2VUQTFUVVJDYUV4VVVtMVpWRVYwVDBSQk1scFRNVzFaZWxVeFdWZE5kMDVFYTNsYWFtZDFZVzVDYkZvMVJHVkJRVWRvVFZGUmtONEFBYUV4QkGSlQMAMs0H0M0EZZMFzQlgzQTs3gACoTAHoTEE",
-      "excerpt": "Frisches Kapital von Y Combinator, aber ohne das Programm: Das Legal-AI-Startup FluxCap hat sich Geld des berühmten Silicon-Valley-Beschleunigers gesichert, ohne dessen Programm zu durchlaufen.",
-      "date": "2026-11-28T11:50:00.000Z",
-      "source": "Gründerszene",
-      "category": "KI & Tech",
-      "score": 9
-    },
-    {
-      "title": "Microsoft Build 2025: Das Zeitalter der KI-Agenten und der Aufbau des Open Agentic Web",
-      "link": "https://news.microsoft.com/de-de/build2025/",
-      "image": "",
-      "excerpt": "Die wichtigsten Neuigkeiten im Überblick: Microsoft Build 2025 läutet das Zeitalter der KI-Agenten ein: Durch große Fortschritte bei Reasoning und Memory sind KI-Modelle jetzt noch leistungsfähiger, um die Arbeit in Wirtschaft, Forschung und Alltag v",
-      "date": "2025-05-19T16:00:02.000Z",
-      "source": "Microsoft DE",
-      "category": "KI & Tech",
-      "score": 9
-    },
-    {
-      "title": "Welle von Hackerattacken: KI-Angriffe bringen Cybersicherheitsfirmen ans Limit",
-      "link": "https://www.capital.de/wirtschaft-politik/ki-angriffsflut-ueberlastet-cyberabwehr---und-sogar-hacker-38630662.html?utm_medium=standard&amp;utm_source=rss",
-      "image": "https://image.capital.de/38630738/t/gO/v2/w1440/r1.7778/-/ki-cybersicherheit-hackerangriff.jpg",
-      "excerpt": "IT-Notfallteams sind angesichts der Vielzahl an KI-Attacken am Limit. Doch auch Cyberkriminelle kommen nicht mehr hinterher: In einem Fall vertrösteten sie sogar eine Firma, die Lösegeld zahlen wollte",
-      "date": "2026-11-30T13:36:00.000Z",
-      "source": "Capital.de",
-      "category": "Finance & Banking",
-      "score": 9
-    },
-    {
-      "title": "KI-Agenten verändern die digitale Customer Journey - Neue Kontaktpunkte von Information bis Abschluss",
-      "link": "https://www.der-bank-blog.de/ki-agenten-customer-journey/studien/37739306/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
-      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/11/ki-customer-journey-336x200.jpg",
-      "excerpt": "Vom Chatbot im Kundenservice bis zur Empfehlung in der KI-Suche: KI verändert, wie Kunden Informationen finden und Angebote vergleichen. Eine Studie geht der Frage nach, wie Unternehmen diese einsetzen und welche Erwartungen sie damit verbinden.",
-      "date": "2026-11-29T23:15:39.000Z",
+      "title": "Als die KI das Laufen lernte - Warum produktive KI einen ganzheitlichen Rahmen braucht",
+      "link": "https://www.der-bank-blog.de/als-die-ki-das-laufen-lernte/technologie/37737780/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
+      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/09/ki-laufstall-336x200.jpg",
+      "excerpt": "KI wird leistungsfähiger und autonomer. Zugleich fordern selbst führende KI-Unternehmen klare Sicherheitsregeln. Für Unternehmen stellt sich die Frage: Wie schaffen sie einen Rahmen, in dem KI laufen lernen kann, ohne dass jeder Fehltritt zum Risiko ",
+      "date": "2026-12-02T23:25:56.000Z",
       "source": "Der Bank Blog",
       "category": "Finance & Banking",
-      "score": 9
+      "score": 22
+    },
+    {
+      "title": "Die beliebtesten Beiträge im November 2026 - Top Themen für Banken und Sparkassen",
+      "link": "https://www.der-bank-blog.de/die-beliebtesten-beitraege-im-november-2026/trends/37739992/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
+      "image": "https://www.der-bank-blog.de/wp-content/uploads/2018/02/top-trends-banking-336x200.jpg",
+      "excerpt": "Von der KI-Umsetzung in einer Volksbank über neue Aufgaben für Firmenkundenberater bis hin zu Kundenservice und Baufinanzierung. Das Leserinteresse im November war wieder breit gefächert.",
+      "date": "2026-12-03T23:10:02.000Z",
+      "source": "Der Bank Blog",
+      "category": "Finance & Banking",
+      "score": 21
+    },
+    {
+      "title": "KI-Agent in der Handelsüberwachung: Wer meldet den Verdacht? - Was die MAR von automatisierter Handelsüberwachung verlangt",
+      "link": "https://www.der-bank-blog.de/ki-agent-handelsueberwachung-wer/regulierung-aufsicht/37739163/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
+      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/11/ki-agent-handelsueberwachung-336x200.jpg",
+      "excerpt": "Banken testen KI-Agenten, die Alerts in der Handelsüberwachung sortieren und schließen. Im Meldeformular der Finanzaufsicht stehen trotzdem zwei Menschen mit Namen. Wer steht dafür ein, wenn der Agent einen Verdacht schließt, den die Aufsicht später ",
+      "date": "2026-12-03T23:25:32.000Z",
+      "source": "Der Bank Blog",
+      "category": "Finance & Banking",
+      "score": 20
+    },
+    {
+      "title": "KI im Bankensektor: Was 300.000 Stellenanzeigen verraten - Langzeitanalyse der Stellenausschreibungen von 45 Banken",
+      "link": "https://www.der-bank-blog.de/ki-bankensektor-was300-stellenanzeigen/strategie/37739167/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
+      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/11/mitarbeitersuche-ki-kompetenz-336x200.jpg",
+      "excerpt": "Banken investieren Milliarden in künstliche Intelligenz. Eine Analyse von knapp 300.000 Stellenanzeigen untersucht, wie KI die Personalplanung verändert und in welchen Berufsfeldern Finanzinstitute bereits Mitarbeiter mit entsprechenden Kompetenzen s",
+      "date": "2026-12-06T23:25:11.000Z",
+      "source": "Der Bank Blog",
+      "category": "Finance & Banking",
+      "score": 19
+    },
+    {
+      "title": "IBM beziffert Mainframe-Vorteil auf ein KI-Jahresbudget",
+      "link": "https://www.it-finanzmagazin.de/ibm-studie-mainframe-mehrwert-ki-budget-254756/",
+      "image": "",
+      "excerpt": "Die 95 Mio. US-Dollar stammen aus Selbst­auskünften von 1.000 Führungs­kräften und einem fiktiven Modell­unternehmen. Im Anhang räumt IBM ein, dass die Werte nichts vorhersagen ... Der Beitrag IBM beziffert Mainframe-Vorteil auf ein KI-Jahresbudget e",
+      "date": "2026-11-25T11:24:10.000Z",
+      "source": "IT Finanzmagazin KI",
+      "category": "Finance & Banking",
+      "score": 18
+    },
+    {
+      "title": "Noch vor dem Quantencomputer: Wird KI zum Risiko für die Kryptografie der Banken?",
+      "link": "https://www.it-finanzmagazin.de/kryptografie-ki-risiko-banken-255040/",
+      "image": "",
+      "excerpt": "Nur acht Prozent der europäischen Banken setzen ihre Post-Quanten-Roadmap bereits um. Neue KI-Ergebnisse rütteln an der Mathematik hinter genau diesen Verfahren ... Der Beitrag Noch vor dem Quantencomputer: Wird KI zum Risiko für die Kryptografie der",
+      "date": "2026-12-01T11:54:11.000Z",
+      "source": "IT Finanzmagazin KI",
+      "category": "Finance & Banking",
+      "score": 17
+    },
+    {
+      "title": "Finanzabteilungen setzen auf KI, Enclaive sieht Lücke beim Schutz von Finanzdaten",
+      "link": "https://www.it-finanzmagazin.de/kurz-notiert-luenendonk-enclaive-uphold-255272/",
+      "image": "",
+      "excerpt": "Außerdem: Uphold übernimmt DLT Finance, Barracuda erwartet CAPTCHA-Gating beim Phishing, Bitkom begrüßt Bündelung der Datenschutzaufsicht, Tatra banka handelt Krypto über Boerse Stuttgart Digital. Der Beitrag Finanzabteilungen setzen auf KI, Enclaive",
+      "date": "2026-12-02T17:21:13.000Z",
+      "source": "IT Finanzmagazin KI",
+      "category": "Finance & Banking",
+      "score": 16
+    },
+    {
+      "title": "BankenTech 2026: Die Banken machen Fortschritte das Konferenzformat braucht ein Update",
+      "link": "https://www.it-finanzmagazin.de/bankentech-2026-banken-ki-praxis-255420/",
+      "image": "",
+      "excerpt": "In vier Monaten stiegen die monatlichen Modell­kosten einer Bank von gut 7500 auf über 100.000 Euro. Die Institute treiben KI voran, die IT-Dienst­leister blieben blass ... Der Beitrag BankenTech 2026: Die Banken machen Fortschritte das Konferenzform",
+      "date": "2026-12-04T10:24:22.000Z",
+      "source": "IT Finanzmagazin KI",
+      "category": "Finance & Banking",
+      "score": 15
+    },
+    {
+      "title": "Data Mesh als Basis für die KI Readiness von Banken",
+      "link": "https://www.it-finanzmagazin.de/data-mesh-als-basis-fuer-die-ki-readiness-von-banken-252895/",
+      "image": "",
+      "excerpt": "Vor wenigen Jahren versprach Data Mesh, das Datenmanagement großer Organisationen neu zu ordnen. In Banken hat sich das Konzept nicht flächendeckend durchgesetzt. Jetzt bringt die KI seine Bausteine zurück. Die meisten Häuser haben die Grundlage dafü",
+      "date": "2026-11-16T14:37:21.000Z",
+      "source": "IT Finanzmagazin",
+      "category": "Finance & Banking",
+      "score": 14
+    },
+    {
+      "title": "Finanzdienstleister: KI im Kundenservice muss schnell überzeugen",
+      "link": "https://www.it-finanzmagazin.de/studie-ki-im-kundenservice-finanzdienstleister-254229/",
+      "image": "",
+      "excerpt": "53 Prozent der deutschen Verbraucher geben KI-Assistenten im Kundenservice maximal fünf Minuten Zeit, um sich als hilfreich zu erweisen. Zu diesem Ergebnis kommt die Studie „2026 Consumer CX Report” von Five9, einem Anbieter von Contact-Center-Softwa",
+      "date": "2026-11-17T10:17:05.000Z",
+      "source": "IT Finanzmagazin",
+      "category": "Finance & Banking",
+      "score": 13
     },
     {
       "title": "KI-Welle in der Banking-IT: Die Rückkehr nach Westeuropa bleibt (bisher) aus",
@@ -120,16 +140,56 @@
       "date": "2026-11-18T13:08:26.000Z",
       "source": "IT Finanzmagazin",
       "category": "Finance & Banking",
+      "score": 12
+    },
+    {
+      "title": "Online-Betrug: Bankenverband warnt vor Vertrauensverlust und neuer Dynamik durch KI",
+      "link": "https://www.it-finanzmagazin.de/online-betrug-ki-bankenverband-umfrage-255439/",
+      "image": "",
+      "excerpt": "98 % der unter 30-Jährigen halten Online-Banking für sicher, drei Viertel von ihnen haben Betrugs­versuche erlebt. Ältere misstrauen dem Kanal - und melden weniger Angriffe ... Der Beitrag Online-Betrug: Bankenverband warnt vor Vertrauensverlust und ",
+      "date": "2026-12-04T12:25:39.000Z",
+      "source": "IT Finanzmagazin",
+      "category": "Finance & Banking",
+      "score": 11
+    },
+    {
+      "title": "NSA: US-Geheimdienst erwägt strenge Regeln für KI-Firmen, die an Verschlüsselung forschen",
+      "link": "https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss",
+      "image": "",
+      "excerpt": "Durch Fortschritte bei KI gelten einige kryptografische Verfahren als angezählt. Doch wie damit umgehen? Die NSA greift offenbar bereits aktiv in die Arbeit von KI-Firmen ein und will noch mehr Kontrolle.",
+      "date": "2026-12-07T09:06:00.000Z",
+      "source": "Spiegel Netzwelt",
+      "category": "KI & Tech",
+      "score": 10
+    },
+    {
+      "title": "Muse startet in Deutschland: Das taugt Metas neuer »persönlicher KI-Agent«",
+      "link": "https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss",
+      "image": "",
+      "excerpt": "Meta schaltet seinen KI-Helfer nun auch in Deutschland frei. Doch was ist Muse überhaupt? Hier verrät unser Tester, was der gehypte Digitalassistent gut kann und was nervt.",
+      "date": "2026-12-07T16:17:00.000Z",
+      "source": "Spiegel Netzwelt",
+      "category": "KI & Tech",
       "score": 9
     },
     {
-      "title": "FI-Forum 2026: KI-Agenten für jede Führungskraft und jeden Vorstand; FI verbaut reichlich KI",
-      "link": "https://www.it-finanzmagazin.de/fi-forum-2026-agenten-fuer-jeden-vorstand-fi-verbaut-reichlich-ki-253581/",
-      "image": "",
-      "excerpt": "Auf ihrer Hausmesse zeigt die Finanz Informatik (Messebericht), wie KI-Agenten in die Sparkassen kommen sollen, aus dem eigenen Rechenzentrum, mit offenen Modellen und ab 2027 zum Selbstbauen für jeden Vorstand. Der DSGV liefert dazu die Strategie un",
-      "date": "2026-11-12T16:49:12.000Z",
-      "source": "IT Finanzmagazin",
-      "category": "Finance & Banking",
+      "title": "OpenAI dots: Persönliche Agents für Pro und Plus User in Deutschland",
+      "link": "https://onlinemarketing.de/technologie/openai-dots-pro-plus-user-deutschland",
+      "image": "https://onlinemarketing.de/wp-content/uploads/2026/10/Titelbild-fuer-Artikel-2026-10-29T103051.786.png",
+      "excerpt": "Mit Marken wie CHECK24, Kleinanzeigen, Knuspr launcht OpenAI die dots für Privat-User mit Pro- und Plus-Zugang für ChatGPT in Deutschland. Ein dot kann hochpersonalisiert Aufgaben für dich übernehmen.",
+      "date": "2026-12-07T08:12:00.000Z",
+      "source": "OnlineMarketing.de",
+      "category": "Marketing, Vertrieb & Service",
+      "score": 9
+    },
+    {
+      "title": "Google-Suche soll 2027 zum Personal Knowledge Agent werden",
+      "link": "https://onlinemarketing.de/seo/google-suche-2027-personal-knowledge-agent",
+      "image": "https://onlinemarketing.de/wp-content/uploads/2026/03/Titelbild-fuer-Artikel-73.png",
+      "excerpt": "Als Antwort auf populäre Agents möchte Google laut internen Dokumenten die Suche in eine persönliche Agent-Umgebung verwandeln. Das würde die Internetsuche grundlegend verändern. Google baut dafür die Verknüpfung mit Apps wie Gemini, Gmail und Co. au",
+      "date": "2026-12-07T07:55:00.000Z",
+      "source": "OnlineMarketing.de",
+      "category": "Marketing, Vertrieb & Service",
       "score": 9
     },
     {
@@ -153,144 +213,24 @@
       "score": 9
     },
     {
-      "title": "KI im Customer Success: Anwendung, Tools und Best Practices",
-      "link": "https://blog.hubspot.de/service/ki-customer-success",
+      "title": "KI-gestütztes Sales Forecasting: So bauen Sie präzise Umsatzprognosen auf",
+      "link": "https://blog.hubspot.de/sales/ki-gestuetztes-sales-forecasting",
       "image": "",
-      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/service/ki-customer-success\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/Germany/Blog_images/ki-customer-success.webp\" alt=\"KI im Customer-Succes",
-      "date": "2026-10-05T11:08:43.000Z",
-      "source": "HubSpot Service",
+      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/sales/ki-gestuetztes-sales-forecasting\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/Germany/Blog_images/ki-gestuetztes-sales-forecasting-hero.png",
+      "date": "2026-10-01T07:11:17.000Z",
+      "source": "HubSpot Sales",
       "category": "Marketing, Vertrieb & Service",
       "score": 9
     },
     {
-      "title": "MCP-Server wird Pflicht: Google führt neue Regeln für KI-Agenten ein",
-      "link": "https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html",
-      "image": "",
-      "excerpt": "Ab Februar 2027 gelten neue Regeln für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste. ( a href= https://www.golem.de/specials/ki/ KI /a , a href= https://www.golem.de/specials/google/ Google /a ) img src= https://cpx.golem.de",
-      "date": "2026-11-30T15:53:10.000Z",
-      "source": "Golem.de",
+      "title": "KI Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten",
+      "link": "https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/",
+      "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/werkzeuge-toolbox-scaled-e1796641378767.jpg",
+      "excerpt": "Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton SavinovSeit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:i",
+      "date": "2026-12-07T12:09:19.000Z",
+      "source": "netzpolitik.org",
       "category": "KI & Tech",
       "score": 8
-    },
-    {
-      "title": "Sechs KI-Trends, von denen wir 2025 noch mehr sehen werden",
-      "link": "https://news.microsoft.com/de-de/sechs-ki-trends-von-denen-wir-2025-noch-mehr-sehen-werden/",
-      "image": "",
-      "excerpt": "Künstliche Intelligenz (KI) hat sich längst als unverzichtbares Werkzeug in Beruf und Alltag etabliert. Im Jahr 2025 wird sie jedoch weit mehr sein: KI wird neue Möglichkeiten eröffnen, komplexe Herausforderungen lösen und den Fortschritt in Wissensc",
-      "date": "2024-12-06T10:58:52.000Z",
-      "source": "Microsoft DE",
-      "category": "KI & Tech",
-      "score": 8
-    },
-    {
-      "title": "KI-Agenten: Bei Geld endet das Vertrauen der Firmen - Autonome Systeme zwischen Einsatz und Verantwortung",
-      "link": "https://www.der-bank-blog.de/ki-agenten-bei-geld/studien/37739261/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
-      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/11/ki-agenten-autonomie-kontrolle-336x200.jpg",
-      "excerpt": "Recherchieren, Kundenanfragen bearbeiten, Zahlungen auslösen: Unternehmen räumen KI-Agenten je nach Aufgabe sehr unterschiedliche Freiheiten ein. Eine Befragung beleuchtet, wo Entscheider Grenzen ziehen und wie sie den weiteren Einsatz absichern.",
-      "date": "2026-11-26T23:15:52.000Z",
-      "source": "Der Bank Blog",
-      "category": "Finance & Banking",
-      "score": 8
-    },
-    {
-      "title": "Finanzdienstleister: KI im Kundenservice muss schnell überzeugen",
-      "link": "https://www.it-finanzmagazin.de/studie-ki-im-kundenservice-finanzdienstleister-254229/",
-      "image": "",
-      "excerpt": "53 Prozent der deutschen Verbraucher geben KI-Assistenten im Kundenservice maximal fünf Minuten Zeit, um sich als hilfreich zu erweisen. Zu diesem Ergebnis kommt die Studie „2026 Consumer CX Report” von Five9, einem Anbieter von Contact-Center-Softwa",
-      "date": "2026-11-17T10:17:05.000Z",
-      "source": "IT Finanzmagazin",
-      "category": "Finance & Banking",
-      "score": 8
-    },
-    {
-      "title": "Hat Anthropic Claude eine Wettbewerbsbremse einprogrammiert? Das Unternehmen dementiert",
-      "link": "https://onlinemarketing.de/technologie/claude-sabotageverdacht-anthropic-dementiert",
-      "image": "https://onlinemarketing.de/wp-content/uploads/2026/11/Titelbild-fuer-Artikel-2026-11-24T115820.593.png",
-      "excerpt": "Anthropic räumt ein, die Qualität von Claudes Antworten auf bestimmte Forschungsanfragen zeitweise unbemerkt verschlechtert zu haben. Den Verdacht, damit die eigene Konkurrenz ausbremsen zu wollen, weist das Unternehmen zurück.",
-      "date": "2026-11-30T12:07:47.000Z",
-      "source": "OnlineMarketing.de",
-      "category": "Marketing, Vertrieb & Service",
-      "score": 8
-    },
-    {
-      "title": "Unternehmen haben Nachholbedarf bei der KI-Sicherheit Infografik - Neue Angriffsmethoden erfordern mehr IT-Sicherheit",
-      "link": "https://www.der-bank-blog.de/unternehmen-nachholbedarf-ki-sicherheit/studien/37739034/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
-      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/10/ki-verschaerft-cyberrisiken-336x200.jpg",
-      "excerpt": "KI verändert die Cybersicherheit: Angreifer nutzen neue Möglichkeiten für Betrug und Manipulation. Gleichzeitig entstehen Risiken durch eigene KI-Anwendungen. Eine Studie zeigt, wo die größten Lücken liegen und welche Maßnahmen jetzt wichtig werden.",
-      "date": "2026-11-29T23:10:52.000Z",
-      "source": "Der Bank Blog",
-      "category": "Finance & Banking",
-      "score": 7
-    },
-    {
-      "title": "Google: Endlich Klickdaten in AI Performance Reports in Search Console geplant",
-      "link": "https://onlinemarketing.de/seo/google-klickdaten-ai-performance-reports-search-console",
-      "image": "https://onlinemarketing.de/wp-content/uploads/2026/06/generative-ai-features-performance-report-1024x786.webp",
-      "excerpt": "In den nächsten Wochen, vielleicht sogar schon Anfang Dezember, sollen Googles Leistungsberichte für generative KI in der Search Console Klickdaten erhalten. Das würde die Sichtbarkeitsanalyse im KI-Zeitalter deutlich optimieren. Noch gibt es aber ke",
-      "date": "2026-11-30T09:03:34.000Z",
-      "source": "OnlineMarketing.de",
-      "category": "Marketing, Vertrieb & Service",
-      "score": 7
-    },
-    {
-      "title": "BKA nutzt Löschersuchen als bevorzugtes Mittel gegen Terrorinhalte online",
-      "link": "https://www.heise.de/news/BKA-nutzt-Loeschersuchen-als-bevorzugtes-Mittel-gegen-Terrorinhalte-online-11543283.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/7/9/1/shutterstock_1850024530-25bd80e31974dfc2.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "Die EU-Verordnung gegen terroristische Online-Inhalte zeigt Wirkung, doch künstliche Intelligenz und Hoster ohne EU-Vertretung werfen neue Fragen auf.",
-      "date": "2026-11-30T15:40:00.000Z",
-      "source": "Heise Online",
-      "category": "KI & Tech",
-      "score": 7
-    },
-    {
-      "title": "OpenAI: KI-Entwickler wirft Apple Diebstahl von Geschäftsgeheimnissen vor",
-      "link": "https://www.spiegel.de/netzwelt/openai-ki-entwickler-wirft-apple-diebstahl-von-geschaeftsgeheimnissen-vor-a-97039215-746c-4cfc-9dc9-fa9c9adff1ef#ref=rss",
-      "image": "",
-      "excerpt": "Der Streit zwischen OpenAI und Apple spitzt sich zu: Der KI-Entwickler wirft dem iPhone-Konzern vor, Geschäftsgeheimnisse gestohlen und den Zugang zu Lieferanten blockiert zu haben.",
-      "date": "2026-11-27T21:44:00.000Z",
-      "source": "Spiegel Netzwelt",
-      "category": "KI & Tech",
-      "score": 7
-    },
-    {
-      "title": "Workslop: Wenn KI zur Produktivitätsfalle wird - Mehr Output, weniger Nutzen",
-      "link": "https://www.der-bank-blog.de/workslop-wenn-ki-produktivitaetsfalle/humor/37737837/?utm_source=bankblog&#038;utm_medium=rss&#038;utm_campaign=rss",
-      "image": "https://www.der-bank-blog.de/wp-content/uploads/2026/09/workslop-336x200.jpg",
-      "excerpt": "Mit Künstlicher Intelligenz wächst der Output in Unternehmen schneller denn je. Zugleich wird es schwieriger, den tatsächlichen Wert der Ergebnisse zu erkennen. Workslop fordert Führungskräfte heraus, Qualität, Verantwortung und Produktivität neu zu ",
-      "date": "2026-11-26T23:20:22.000Z",
-      "source": "Der Bank Blog",
-      "category": "Finance & Banking",
-      "score": 7
-    },
-    {
-      "title": "IBM beziffert Mainframe-Vorteil auf ein KI-Jahresbudget",
-      "link": "https://www.it-finanzmagazin.de/ibm-studie-mainframe-mehrwert-ki-budget-254756/",
-      "image": "",
-      "excerpt": "Die 95 Mio. US-Dollar stammen aus Selbst­auskünften von 1.000 Führungs­kräften und einem fiktiven Modell­unternehmen. Im Anhang räumt IBM ein, dass die Werte nichts vorhersagen ... Der Beitrag IBM beziffert Mainframe-Vorteil auf ein KI-Jahresbudget e",
-      "date": "2026-11-25T11:24:10.000Z",
-      "source": "IT Finanzmagazin KI",
-      "category": "Finance & Banking",
-      "score": 7
-    },
-    {
-      "title": "Data Mesh als Basis für die KI Readiness von Banken",
-      "link": "https://www.it-finanzmagazin.de/data-mesh-als-basis-fuer-die-ki-readiness-von-banken-252895/",
-      "image": "",
-      "excerpt": "Vor wenigen Jahren versprach Data Mesh, das Datenmanagement großer Organisationen neu zu ordnen. In Banken hat sich das Konzept nicht flächendeckend durchgesetzt. Jetzt bringt die KI seine Bausteine zurück. Die meisten Häuser haben die Grundlage dafü",
-      "date": "2026-11-16T14:37:21.000Z",
-      "source": "IT Finanzmagazin",
-      "category": "Finance & Banking",
-      "score": 7
-    },
-    {
-      "title": "Not-Aus-Schalter für alle KI-Systeme? 92 % der Deutschen wollen das",
-      "link": "https://www.it-finanzmagazin.de/bitkom-umfrage-not-aus-schalter-fuer-alle-ki-systeme-253808/",
-      "image": "",
-      "excerpt": "Eine repräsentative Umfrage von Bitkom Research im Auftrag des Digitalverbands Bitkom unter 1.006 Personen in Deutschland zeigt: KI weckt bei vielen grundlegende Ängste. So fürchten etwa 49 Prozent, eine selbstständig handelnde KI könne die Menschhei",
-      "date": "2026-11-10T10:49:37.000Z",
-      "source": "IT Finanzmagazin KI",
-      "category": "Finance & Banking",
-      "score": 7
     },
     {
       "title": "GEO für die KI-Suche – Erfolgsfaktor Social Media: Die besten Insights aus Blog und Podcast",
@@ -300,17 +240,7 @@
       "date": "2026-11-30T09:52:54.000Z",
       "source": "Allfacebook.de",
       "category": "Marketing, Vertrieb & Service",
-      "score": 6
-    },
-    {
-      "title": "Eine Millionen Huangs: Wie KI den Gründerkult im Silicon Valley verstärkt",
-      "link": "https://www.businessinsider.de/gruenderszene/ki-macht-den-founder-mode-moeglich-warum-tech-gruender-kuenftig-mehr-kontrolle-haben/zxwg9lb/",
-      "image": "https://assets.businessinsider.de/1/voNk9oBD2h0dHBzOi8vdnNzcWcuY2RuLmltYWdlcy5yaW5ncHVibGlzaGluZy5jb20vMS82Y0VrOW1jYUhSMGNITTZMeTkyYzNOeFp5NWpaRzR1YVcxaFoyVnpMbkpwYm1kd2RXSnNhWE5vYVc1bkxtTnZiUzh4TDNKc01HczViRWRoU0ZJd1kwaE5Oa3g1T1haWk1sSjFURzFXTVV3elFqRmlTRTVxWWxoTmRsUlZVa0pZZVRneVdrZEdhRTFFU1RCTmFUQXhXVzFWZWt4VVVtcFBWR2QwV1ZSck1WbHBNV2xOZWtac1RtcE5lbGt5VW1wT2VsVjFZVzVDYkZvMVJHVkJRVWRvVFZGUmtONEFBYUV4QkGSlQMAzQE_zQfQzQRlkwXNCWDNBOzeAAKhMAehMQQ",
-      "excerpt": "Jensen Huang ist ein Gründer, der sich in jedes Detail seines Unternehmens einmischt, kaum Verantwortung abgibt und Nvidia eng an seine eigene Person bindet. Was Management-Lehrbücher als Mikromanagement kritisieren würden, hat im Silicon Valley eine",
-      "date": "2026-11-30T07:26:00.000Z",
-      "source": "Gründerszene",
-      "category": "KI & Tech",
-      "score": 6
+      "score": 8
     },
     {
       "title": "Feed und Fudder Podcast 96 – GEO in der Praxis",
@@ -320,16 +250,66 @@
       "date": "2026-11-25T22:55:39.000Z",
       "source": "Allfacebook.de",
       "category": "Marketing, Vertrieb & Service",
+      "score": 8
+    },
+    {
+      "title": "KI im Customer Success: Anwendung, Tools und Best Practices",
+      "link": "https://blog.hubspot.de/service/ki-customer-success",
+      "image": "",
+      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/service/ki-customer-success\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/Germany/Blog_images/ki-customer-success.webp\" alt=\"KI im Customer-Succes",
+      "date": "2026-10-05T11:08:43.000Z",
+      "source": "HubSpot Service",
+      "category": "Marketing, Vertrieb & Service",
+      "score": 8
+    },
+    {
+      "title": "So erstellen Sie eine KI-Wissensdatenbank, die wirklich funktioniert",
+      "link": "https://blog.hubspot.de/service/ki-wissensdatenbank",
+      "image": "",
+      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/service/ki-wissensdatenbank\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/ai-knowledge-base-1-20241115-4080442.webp\" alt=\"woman looks up informati",
+      "date": "2026-08-25T10:33:55.000Z",
+      "source": "HubSpot Service",
+      "category": "Marketing, Vertrieb & Service",
+      "score": 8
+    },
+    {
+      "title": "Arbeitsspeicher unbezahlbar? Mit diesen 4 Tipps sparen Sie",
+      "link": "https://www.pcwelt.de/article/3038555/hohe-ram-preise-so-kommen-sie-guenstig-an-arbeitsspeicher.html",
+      "image": "https://www.pcwelt.de/wp-content/uploads/2026/01/RAM-memory-stick-module-exposed-and-sitting-on-a-circuit-board-1.jpg?quality=50&#038;strip=all",
+      "excerpt": "Derzeit herrscht auf dem PC-Markt eine Arbeitsspeicherkrise. Die hohe Nachfrage von KI-Unternehmen nach RAM hat zu einer Verknappung des Angebots geführt und die Preise massiv in die Höhe getrieben. Für diejenigen, die einen neuen PC aufrüsten oder b",
+      "date": "2026-12-07T14:30:00.000Z",
+      "source": "PC-Welt",
+      "category": "KI & Tech",
+      "score": 7
+    },
+    {
+      "title": "Kundenservice-Automatisierung: Zeit sparen und Kundschaft begeistern",
+      "link": "https://blog.hubspot.de/service/kundenservice-automatisierung",
+      "image": "",
+      "excerpt": "div class=\"hs-featured-image-wrapper\" a href=\"https://blog.hubspot.de/service/kundenservice-automatisierung\" title=\"\" class=\"hs-featured-image-link\" img src=\"https://blog.hubspot.de/hubfs/Customer-service-automation-1-20260225-7698533.webp\" alt=\"Cust",
+      "date": "2026-08-25T10:32:40.000Z",
+      "source": "HubSpot Service",
+      "category": "Marketing, Vertrieb & Service",
+      "score": 7
+    },
+    {
+      "title": "Sechs KI-Trends, von denen wir 2025 noch mehr sehen werden",
+      "link": "https://news.microsoft.com/de-de/sechs-ki-trends-von-denen-wir-2025-noch-mehr-sehen-werden/",
+      "image": "",
+      "excerpt": "Künstliche Intelligenz (KI) hat sich längst als unverzichtbares Werkzeug in Beruf und Alltag etabliert. Im Jahr 2025 wird sie jedoch weit mehr sein: KI wird neue Möglichkeiten eröffnen, komplexe Herausforderungen lösen und den Fortschritt in Wissensc",
+      "date": "2024-12-06T10:58:52.000Z",
+      "source": "Microsoft DE",
+      "category": "KI & Tech",
       "score": 6
     },
     {
-      "title": "Black Friday bricht Rekorde: Milliardenausgaben und Umsatzplus dank KI",
-      "link": "https://onlinemarketing.de/e-commerce/black-friday-rekorde-milliarden-ki",
-      "image": "https://onlinemarketing.de/wp-content/uploads/2026/11/Titelbild-fuer-Artikel-2026-11-24T153410.307.png",
-      "excerpt": "Der Black Friday sorgte in den USA für Ausgaben in Höhe von über 13 Milliarden US-Dollar, dazu kommen Einkünfte von Thanksgiving und dem Cyber Monday. Auch in Deutschland steht ein Rekord an – und schon der nächste Event-Tag. Besonders KI-Lösungen un",
-      "date": "2026-11-30T11:10:27.000Z",
-      "source": "OnlineMarketing.de",
-      "category": "Marketing, Vertrieb & Service",
+      "title": "Microsoft Build 2025: Das Zeitalter der KI-Agenten und der Aufbau des Open Agentic Web",
+      "link": "https://news.microsoft.com/de-de/build2025/",
+      "image": "",
+      "excerpt": "Die wichtigsten Neuigkeiten im Überblick: Microsoft Build 2025 läutet das Zeitalter der KI-Agenten ein: Durch große Fortschritte bei Reasoning und Memory sind KI-Modelle jetzt noch leistungsfähiger, um die Arbeit in Wirtschaft, Forschung und Alltag v",
+      "date": "2025-05-19T16:00:02.000Z",
+      "source": "Microsoft DE",
+      "category": "KI & Tech",
       "score": 5
     }
   ]
