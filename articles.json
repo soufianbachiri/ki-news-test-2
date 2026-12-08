@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-08T20:54:31.492Z",
+  "updated": "2026-12-08T20:58:22.592Z",
   "total_fetched": 82,
   "articles": [
-    {
-      "title": "Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz",
-      "link": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/",
-      "image": "https://the-decoder.de/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
-      "excerpt": "Google veröffentlicht mit Nano Banana 3 ein neues Bildmodell, das fertige Motive in bis zu sechs Ebenen zerlegt und bearbeitbare SVG-Dateien ausgibt. Es unterstützt native Transparenz, Auflösungen bis 8K und startet weltweit in allen Google-Diensten ",
-      "date": "2026-12-08T18:34:26.000Z",
-      "source": "The Decoder",
-      "category": "Neue Modelle",
-      "score": 9
-    },
-    {
-      "title": "Cohere Transcribe 2 führt das Open ASR Leaderboard bei offenen Modellen an",
-      "link": "https://the-decoder.de/cohere-transcribe-2-fuehrt-das-open-asr-leaderboard-bei-offenen-modellen-an/",
-      "image": "https://the-decoder.de/wp-content/uploads/2026/07/cohere_Logo.png",
-      "excerpt": "Mit Transcribe 2 und Transcribe 2 Nano hat Cohere zwei neue Open-Weight-Modelle zur automatischen Spracherkennung (ASR) veröffentlicht. Der Artikel Cohere Transcribe 2 führt das Open ASR Leaderboard bei offenen Modellen an erschien zuerst auf The Dec",
-      "date": "2026-12-07T18:34:50.000Z",
-      "source": "The Decoder",
-      "category": "Neue Modelle",
-      "score": 9
-    },
     {
       "title": "Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten",
       "link": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html",
@@ -33,22 +13,32 @@
       "score": 9
     },
     {
+      "title": "Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz",
+      "link": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/",
+      "image": "https://the-decoder.de/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
+      "excerpt": "Google veröffentlicht mit Nano Banana 3 ein neues Bildmodell, das fertige Motive in bis zu sechs Ebenen zerlegt und bearbeitbare SVG-Dateien ausgibt. Es unterstützt native Transparenz, Auflösungen bis 8K und startet weltweit in allen Google-Diensten ",
+      "date": "2026-12-08T18:34:26.000Z",
+      "source": "The Decoder",
+      "category": "Neue Modelle",
+      "score": 8
+    },
+    {
+      "title": "Cohere Transcribe 2 führt das Open ASR Leaderboard bei offenen Modellen an",
+      "link": "https://the-decoder.de/cohere-transcribe-2-fuehrt-das-open-asr-leaderboard-bei-offenen-modellen-an/",
+      "image": "https://the-decoder.de/wp-content/uploads/2026/07/cohere_Logo.png",
+      "excerpt": "Mit Transcribe 2 und Transcribe 2 Nano hat Cohere zwei neue Open-Weight-Modelle zur automatischen Spracherkennung (ASR) veröffentlicht. Der Artikel Cohere Transcribe 2 führt das Open ASR Leaderboard bei offenen Modellen an erschien zuerst auf The Dec",
+      "date": "2026-12-07T18:34:50.000Z",
+      "source": "The Decoder",
+      "category": "Neue Modelle",
+      "score": 8
+    },
+    {
       "title": "Oh là là: OVHcloud steigt in höhere Etagen des KI-Markts auf",
       "link": "https://www.datacenter-insider.de/oh-la-la-ovhcloud-steigt-in-hoehere-etagen-des-ki-markts-auf-a-ffceaeeba59e2b80dc2f7c4e0e5f24b3/",
       "image": "http://www.datacenter-insider.de/imagerss/KdeDJbnckAcAFr2I9mhKo2Py7kw=/500x500/smart/filters:format(jpg):quality(80)/p7i.vogel.de/wcms/38/fa/38fa977423c3228d00dfca9f18157a5d/0134741956v1.jpeg",
       "excerpt": "Beim AI Summit am 19. November 2026 in Paris stellt OVHcloud 55 Neuheiten vor, von GPUs über eigene Sprachmodelle bis zu einer Kollaborationsplattform. Verfügbar sind davon 21; viele Bausteine für KI-Agenten sind noch Alpha.",
       "date": "2026-12-07T11:00:00.000Z",
       "source": "Dev-Insider",
-      "category": "Neue Modelle",
-      "score": 8
-    },
-    {
-      "title": "Canva bündelt Gestaltungs-KI im Assistenten Cora",
-      "link": "https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/6/3/4/Brand-e82e7bb23f76500e.png?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "Der KI-Assistent Cora soll in der Design-App Canva aus Vorgaben Präsentationen, Webseiten und Werbematerial erstellen, die sich anschließend bearbeiten lassen.",
-      "date": "2026-12-08T18:00:00.000Z",
-      "source": "Heise KI",
       "category": "KI-Tools & Features",
       "score": 8
     },
@@ -73,16 +63,6 @@
       "score": 8
     },
     {
-      "title": "Anthropic rät Unternehmen: Erst prüfen, ob einfacher Code statt eines KI-Agenten reicht",
-      "link": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/",
-      "image": "https://the-decoder.de/wp-content/uploads/2026/11/claude_novartis.png",
-      "excerpt": "Anthropic veröffentlicht einen Praxisleitfaden für den produktiven Einsatz von KI-Agenten, basierend auf eigenen Kundenprojekten. Kernbotschaft: Ein Prototyp steht in Tagen, doch den meisten Aufwand verursacht das Umfeld – Systemzugriffe, Sicherheits",
-      "date": "2026-12-08T12:24:17.000Z",
-      "source": "The Decoder",
-      "category": "Softwareentwicklung",
-      "score": 8
-    },
-    {
       "title": "heise+ | Rapid Reverse Engineering: Hard- und Software mit KI analysieren",
       "link": "https://www.heise.de/ratgeber/Rapid-Reverse-Engineering-Hard-und-Software-mit-KI-analysieren-11526562.html?wt_mc=rss.red.ho.themen.softwareentwicklung.beitrag_plus.beitrag_plus",
       "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/2/3/2/3/jam.KI1Bastel-2038671957-mbr_ONLINE-fdfaba837b440b83.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
@@ -103,6 +83,26 @@
       "score": 8
     },
     {
+      "title": "KI-Agenten sollen Kontext teilen: Neuer Vorstoß von OpenAI, Microsoft und Co.",
+      "link": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/0/6/7/shutterstock_781928653-07228929d1ae1e0b.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
+      "excerpt": "OpenAI, Microsoft, Nvidia und Notion wollen Standards etablieren, damit KI-Agenten gelernten Kontext nahtlos austauschen können.",
+      "date": "2026-12-08T17:33:00.000Z",
+      "source": "Heise KI",
+      "category": "Automatisierung & Agenten",
+      "score": 8
+    },
+    {
+      "title": "Anthropic rät Unternehmen: Erst prüfen, ob einfacher Code statt eines KI-Agenten reicht",
+      "link": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/",
+      "image": "https://the-decoder.de/wp-content/uploads/2026/11/claude_novartis.png",
+      "excerpt": "Anthropic veröffentlicht einen Praxisleitfaden für den produktiven Einsatz von KI-Agenten, basierend auf eigenen Kundenprojekten. Kernbotschaft: Ein Prototyp steht in Tagen, doch den meisten Aufwand verursacht das Umfeld – Systemzugriffe, Sicherheits",
+      "date": "2026-12-08T12:24:17.000Z",
+      "source": "The Decoder",
+      "category": "Automatisierung & Agenten",
+      "score": 8
+    },
+    {
       "title": "Was dürfen KI-Agenten entscheiden?",
       "link": "https://www.bigdata-insider.de/ki-agenten-befugnisse-kontrolle-menschliche-freigabe-a-c62e46083f4507662c42a4867465b951/",
       "image": "http://www.bigdata-insider.de/imagerss/WwT6jPwsmor77kmg0uY9Qb1A2iQ=/500x500/smart/filters:format(jpg):quality(80)/p7i.vogel.de/wcms/27/bd/27bd4897dfe53ba9817cfb37081a19ac/0133760235v1.jpeg",
@@ -113,21 +113,31 @@
       "score": 8
     },
     {
-      "title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
-      "link": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/9/5/6/nothing-ear-note_1-1dcbdee0195c55a2.png?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.",
-      "date": "2026-12-08T16:00:00.000Z",
+      "title": "So belegen Datenteams die Herkunft von KI-Trainingsdaten",
+      "link": "https://www.bigdata-insider.de/ki-verordnung-trainingsdaten-herkunft-lineage-nachweis-a-07ca91701f891b00dc665853125ac76b/",
+      "image": "http://www.bigdata-insider.de/imagerss/DamimDOYdJ_k4x84d2tH-LvCVFk=/500x500/smart/filters:format(jpg):quality(80)/p7i.vogel.de/wcms/04/32/0432a37994ae913089601c392031e126/0134641857v1.jpeg",
+      "excerpt": "Die KI-Verordnung verlangt von Anbietern Angaben dazu, woher ihre Trainingsdaten stammen. OpenLineage oder Unity Catalog, MLflow und DVC erfassen je einen Abschnitt des Wegs vom Rohdatensatz bis zur Modellversion. Der Beitrag zeigt, wie Datenteams di",
+      "date": "2026-12-07T07:00:00.000Z",
+      "source": "BigData-Insider",
+      "category": "Forschung & Grundlagen",
+      "score": 8
+    },
+    {
+      "title": "Tencent will mit offenem KI-Modell 52 mathematische Probleme gelöst haben",
+      "link": "https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/0/0/8/shutterstock_2476899523-2b5599567ec7c71d.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
+      "excerpt": "Tencent will mit einer Untersuchung zeigen, dass mathematische Entdeckungen auch mit öffentlich verfügbaren KI-Modellen und begrenztem Budget möglich sind.",
+      "date": "2026-12-08T16:46:00.000Z",
       "source": "Heise KI",
-      "category": "KI-Tools & Features",
+      "category": "Neue Modelle",
       "score": 7
     },
     {
-      "title": "WhatsApp soll Betrugsversuche per KI direkt auf dem Smartphone erkennen",
-      "link": "https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/9/0/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "WhatsApp soll Betrugsversuche mithilfe eines KI-Modells erkennen. Die Nachrichtenanalyse erfolgt laut dem Unternehmen ausschließlich auf dem Smartphone.",
-      "date": "2026-12-08T13:48:00.000Z",
+      "title": "Canva bündelt Gestaltungs-KI im Assistenten Cora",
+      "link": "https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/6/3/4/Brand-e82e7bb23f76500e.png?height=300&amp;org_if_sml=1&amp;q=75",
+      "excerpt": "Der KI-Assistent Cora soll in der Design-App Canva aus Vorgaben Präsentationen, Webseiten und Werbematerial erstellen, die sich anschließend bearbeiten lassen.",
+      "date": "2026-12-08T18:00:00.000Z",
       "source": "Heise KI",
       "category": "KI-Tools & Features",
       "score": 7
@@ -143,33 +153,23 @@
       "score": 7
     },
     {
-      "title": "KI-Agenten sollen Kontext teilen: Neuer Vorstoß von OpenAI, Microsoft und Co.",
-      "link": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/0/6/7/shutterstock_781928653-07228929d1ae1e0b.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "OpenAI, Microsoft, Nvidia und Notion wollen Standards etablieren, damit KI-Agenten gelernten Kontext nahtlos austauschen können.",
-      "date": "2026-12-08T17:33:00.000Z",
+      "title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
+      "link": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/9/5/6/nothing-ear-note_1-1dcbdee0195c55a2.png?height=300&amp;org_if_sml=1&amp;q=75",
+      "excerpt": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.",
+      "date": "2026-12-08T16:00:00.000Z",
       "source": "Heise KI",
-      "category": "Automatisierung & Agenten",
-      "score": 7
+      "category": "KI-Tools & Features",
+      "score": 6
     },
     {
-      "title": "Tencent will mit offenem KI-Modell 52 mathematische Probleme gelöst haben",
-      "link": "https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
-      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/0/0/8/shutterstock_2476899523-2b5599567ec7c71d.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
-      "excerpt": "Tencent will mit einer Untersuchung zeigen, dass mathematische Entdeckungen auch mit öffentlich verfügbaren KI-Modellen und begrenztem Budget möglich sind.",
-      "date": "2026-12-08T16:46:00.000Z",
+      "title": "WhatsApp soll Betrugsversuche per KI direkt auf dem Smartphone erkennen",
+      "link": "https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html?wt_mc=rss.red.ho.themen.k%C3%BCnstliche+intelligenz.beitrag.beitrag",
+      "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/9/0/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg?height=300&amp;org_if_sml=1&amp;q=75",
+      "excerpt": "WhatsApp soll Betrugsversuche mithilfe eines KI-Modells erkennen. Die Nachrichtenanalyse erfolgt laut dem Unternehmen ausschließlich auf dem Smartphone.",
+      "date": "2026-12-08T13:48:00.000Z",
       "source": "Heise KI",
-      "category": "Forschung & Grundlagen",
-      "score": 7
-    },
-    {
-      "title": "So belegen Datenteams die Herkunft von KI-Trainingsdaten",
-      "link": "https://www.bigdata-insider.de/ki-verordnung-trainingsdaten-herkunft-lineage-nachweis-a-07ca91701f891b00dc665853125ac76b/",
-      "image": "http://www.bigdata-insider.de/imagerss/DamimDOYdJ_k4x84d2tH-LvCVFk=/500x500/smart/filters:format(jpg):quality(80)/p7i.vogel.de/wcms/04/32/0432a37994ae913089601c392031e126/0134641857v1.jpeg",
-      "excerpt": "Die KI-Verordnung verlangt von Anbietern Angaben dazu, woher ihre Trainingsdaten stammen. OpenLineage oder Unity Catalog, MLflow und DVC erfassen je einen Abschnitt des Wegs vom Rohdatensatz bis zur Modellversion. Der Beitrag zeigt, wie Datenteams di",
-      "date": "2026-12-07T07:00:00.000Z",
-      "source": "BigData-Insider",
-      "category": "Forschung & Grundlagen",
+      "category": "KI-Tools & Features",
       "score": 6
     }
   ]
