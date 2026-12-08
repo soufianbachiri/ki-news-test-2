@@ -434,7 +434,7 @@
         .filter(a => a.image && a.image.trim() !== '');
     }
 
-    const CACHE_KEY = 'ki_news_v2_cache_' + new Date().toISOString().slice(0, 10);
+    const CACHE_KEY = 'ki_news_v3_cache_' + new Date().toISOString().slice(0, 10);
     const CACHE_TTL = 6 * 60 * 60 * 1000; // 6 Stunden
 
     function saveCache(articles) {
@@ -455,7 +455,11 @@
 
     async function loadAll() {
       // 1. Sofort aus Cache zeigen wenn vorhanden
-      const cached = loadCache();
+      // Nur Artikel mit aktuellen Kategorien zulassen (alte Finance/HR/... verwerfen)
+      const VALID = new Set(Object.values(CATEGORIES));
+      const onlyValid = list => (list || []).filter(a => VALID.has(a.category));
+
+      const cached = onlyValid(loadCache());
       if (cached && cached.length > 0) {
         allArticles = cached.map(a => ({ ...a, date: new Date(a.date) }));
         renderCarousel();
@@ -467,9 +471,10 @@
         const res = await fetch('./articles.json?t=' + Date.now());
         if (res.ok) {
           const data = await res.json();
-          if (data.articles && data.articles.length > 0) {
-            allArticles = data.articles.map(a => ({ ...a, date: new Date(a.date) }));
-            saveCache(data.articles);
+          const fresh = onlyValid(data.articles);
+          if (fresh.length > 0) {
+            allArticles = fresh.map(a => ({ ...a, date: new Date(a.date) }));
+            saveCache(fresh);
             renderCarousel();
             return;
           }
