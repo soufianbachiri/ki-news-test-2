@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════
 // KI News Fetcher — läuft wöchentlich via GitHub Actions
-// Holt alle RSS-Feeds, bewertet Artikel mit Gemini
-// und speichert die besten Artikel als articles.json
+// Holt KI-/Tech-/Entwickler-RSS-Feeds, filtert Finanzen/Politik/Polemik
+// raus, bewertet + kategorisiert mit Gemini, speichert articles.json
 //
 // FIXES (2026-09-18):
 //  - Echter Gemini-HTTP-Fehler wird jetzt geloggt (Status + Body)
@@ -15,108 +15,96 @@
 
 const { writeFileSync, readFileSync, existsSync } = require('fs');
 
-// ── Quellen — nur deutschsprachige DACH-Medien ──
+// ── Kategorien (werden von Gemini pro Artikel vergeben) ──
+const CATEGORIES = {
+  M: 'Neue Modelle',
+  T: 'KI-Tools & Features',
+  D: 'Softwareentwicklung',
+  A: 'Automatisierung & Agenten',
+  F: 'Forschung & Grundlagen',
+};
+
+// ── Quellen — deutschsprachige Tech-/KI-/Entwickler-Medien ──
+// Bewusst KEINE Finanz-, Wirtschafts-, Politik- oder Marketing-Quellen.
 const SOURCES = [
-  // KI & Tech — DACH
-  { name: 'Heise Online',          url: 'https://www.heise.de/thema/Kuenstliche-Intelligenz.xml', category: 'KI & Tech' },
-  { name: 't3n',                   url: 'https://t3n.de/tag/kuenstliche-intelligenz/rss.xml', category: 'KI & Tech' },
-  { name: 'Golem.de',              url: 'https://www.golem.de/rss.php?feed=ATOM1.0', category: 'KI & Tech' },
-  { name: 'Wired DE',              url: 'https://www.wired.de/feed/', category: 'KI & Tech' },
-  { name: 'MIT Tech Review DE',    url: 'https://www.technologyreview.de/feed/', category: 'KI & Tech' },
-  { name: 'Google Deutschland',    url: 'https://blog.google/intl/de-de/feed/', category: 'KI & Tech' },
-  { name: 'Microsoft DE',          url: 'https://news.microsoft.com/de-de/tag/agents/feed/', category: 'KI & Tech' },
-  { name: 'ZDNet DE',              url: 'https://www.zdnet.de/feed/', category: 'KI & Tech' },
-  { name: 'Computerwoche',         url: 'https://www.computerwoche.de/a/rss.xml', category: 'KI & Tech' },
-  { name: 'PC-Welt',               url: 'https://www.pcwelt.de/feed/', category: 'KI & Tech' },
-  { name: 'CHIP.de',               url: 'https://www.chip.de/rss/news.xml', category: 'KI & Tech' },
-  { name: 'Gründerszene',          url: 'https://www.gruenderszene.de/feed/', category: 'KI & Tech' },
-  { name: 'futurezone.at',         url: 'https://futurezone.at/rss/tech', category: 'KI & Tech' },
-  { name: 'netzpolitik.org',       url: 'https://netzpolitik.org/feed/', category: 'KI & Tech' },
-  { name: 'WirtschaftsWoche Tech', url: 'https://www.wiwo.de/themen/digitale-welt/rss', category: 'KI & Tech' },
-  { name: 'Handelsblatt Tech',     url: 'https://www.handelsblatt.com/rss/technologie', category: 'KI & Tech' },
-  { name: 'Manager Magazin KI',    url: 'https://www.manager-magazin.de/thema/kuenstliche_intelligenz/rss', category: 'KI & Tech' },
-  { name: 'Spiegel Netzwelt',      url: 'https://www.spiegel.de/netzwelt/index.rss', category: 'KI & Tech' },
-  { name: 'SAP News DE',           url: 'https://news.sap.com/de/category/artificial-intelligence/feed/', category: 'KI & Tech' },
-  { name: 'Zeit Online Digital',   url: 'https://www.zeit.de/digital/index.xml', category: 'KI & Tech' },
-  { name: 'FAZ Digital',           url: 'https://www.faz.net/rss/aktuell/digitec/', category: 'KI & Tech' },
-  { name: 'Deutsche Welle Tech',   url: 'https://rss.dw.com/rdf/rss-de-tech', category: 'KI & Tech' },
-  { name: 'Bitkom',                url: 'https://www.bitkom.org/rss/Presse.xml', category: 'KI & Tech' },
-  { name: 'iX Magazin',            url: 'https://www.ix.de/rss.xml', category: 'KI & Tech' },
-  { name: 'c\'t',                  url: 'https://www.ct.de/rss/ct.php', category: 'KI & Tech' },
-  { name: 'Digital Kompakt',       url: 'https://www.digitalkompakt.de/feed/', category: 'KI & Tech' },
-  { name: 'Fraunhofer',            url: 'https://www.fraunhofer.de/de/presse/aktuelles/rss.xml', category: 'KI & Tech' },
-  { name: 'Dataconomy DE',         url: 'https://dataconomy.com/de/feed/', category: 'KI & Tech' },
-
-  // Finance & Banking
-  { name: 'IT Finanzmagazin',      url: 'https://www.it-finanzmagazin.de/tag/kuenstliche-intelligenz/feed/', category: 'Finance & Banking' },
-  { name: 'IT Finanzmagazin KI',   url: 'https://www.it-finanzmagazin.de/tag/ki/feed/', category: 'Finance & Banking' },
-  { name: 'Der Bank Blog',         url: 'https://www.der-bank-blog.de/stichwort/kuenstliche-intelligenz/feed/', category: 'Finance & Banking' },
-  { name: 'Finance Forward',       url: 'https://financeforward.de/feed/', category: 'Finance & Banking' },
-  { name: 'Payment & Banking',     url: 'https://paymentandbanking.com/feed/', category: 'Finance & Banking' },
-  { name: 'BankingHub',            url: 'https://www.bankinghub.eu/feed/', category: 'Finance & Banking' },
-  { name: 'finews.ch',             url: 'https://www.finews.ch/rss/', category: 'Finance & Banking' },
-  { name: 'Gründerszene Fintech',  url: 'https://www.gruenderszene.de/feed/?cat=fintech', category: 'Finance & Banking' },
-  { name: 'WirtschaftsWoche KI',   url: 'https://www.wiwo.de/themen/kuenstliche-intelligenz/rss', category: 'Finance & Banking' },
-  { name: 'Handelsblatt Finanzen', url: 'https://www.handelsblatt.com/rss/finanzen', category: 'Finance & Banking' },
-  { name: 'Capital.de',            url: 'https://www.capital.de/feed', category: 'Finance & Banking' },
-  { name: 'Versicherungsbote',     url: 'https://www.versicherungsbote.de/feed/', category: 'Finance & Banking' },
-  { name: 'FAZ Finanzen',          url: 'https://www.faz.net/rss/aktuell/finanzen/', category: 'Finance & Banking' },
-  { name: 'Tagesschau Wirtschaft', url: 'https://www.tagesschau.de/wirtschaft/index~rss2.xml', category: 'Finance & Banking' },
-
-  // Marketing, Vertrieb & Service
-  { name: 'HubSpot Marketing',     url: 'https://blog.hubspot.de/marketing/rss.xml', category: 'Marketing, Vertrieb & Service' },
-  { name: 'HubSpot Sales',         url: 'https://blog.hubspot.de/sales/rss.xml', category: 'Marketing, Vertrieb & Service' },
-  { name: 'HubSpot Service',       url: 'https://blog.hubspot.de/service/rss.xml', category: 'Marketing, Vertrieb & Service' },
-  { name: 'OMR',                   url: 'https://omr.com/de/daily/feed/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'OnlineMarketing.de',    url: 'https://onlinemarketing.de/feed/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'W&V',                   url: 'https://www.wuv.de/rss/alle-news.xml', category: 'Marketing, Vertrieb & Service' },
-  { name: 'Absatzwirtschaft',      url: 'https://www.absatzwirtschaft.de/feed/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'meedia',                url: 'https://meedia.de/feed/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'Horizont',              url: 'https://www.horizont.net/rss/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'LEAD Digital',          url: 'https://www.lead-digital.de/feed/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'eCommerce Magazin',     url: 'https://www.ecommerce-magazin.de/feed/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'acquisa',               url: 'https://www.acquisa.de/feed', category: 'Marketing, Vertrieb & Service' },
-  { name: 'Internetworld',         url: 'https://www.internetworld.de/rss/feed.html', category: 'Marketing, Vertrieb & Service' },
-  { name: 'BVDW',                  url: 'https://www.bvdw.org/news/rss/', category: 'Marketing, Vertrieb & Service' },
-  { name: 'Allfacebook.de',        url: 'https://allfacebook.de/feed', category: 'Marketing, Vertrieb & Service' },
-  { name: 't3n Marketing',         url: 'https://t3n.de/tag/marketing/rss.xml', category: 'Marketing, Vertrieb & Service' },
-  { name: 'OnlineMarketing Praxis',url: 'https://www.onlinemarketing-praxis.de/feed/', category: 'Marketing, Vertrieb & Service' },
-
-  // HR & Future of Work
-  { name: 'Personalwirtschaft',    url: 'https://www.personalwirtschaft.de/feed/', category: 'HR & Future of Work' },
-  { name: 'HR Journal',            url: 'https://www.hr-journal.de/rss.xml', category: 'HR & Future of Work' },
-  { name: 'Haufe Personal',        url: 'https://www.haufe.de/personal/rss/alle-news.xml', category: 'HR & Future of Work' },
-  { name: 't3n Future of Work',    url: 'https://t3n.de/tag/future-of-work/rss.xml', category: 'HR & Future of Work' },
-  { name: 'HR Pepper',             url: 'https://hr-pepper.de/feed/', category: 'HR & Future of Work' },
-  { name: 'Haufe Karriere',        url: 'https://www.haufe.de/karriere/rss/alle-news.xml', category: 'HR & Future of Work' },
-
-  // Recht & KI
-  { name: 'Legal Tribune Online',  url: 'https://www.lto.de/rss/', category: 'Recht & KI' },
-  { name: 'Heise Recht',           url: 'https://www.heise.de/thema/Recht/rss', category: 'Recht & KI' },
-  { name: 'Datenschutz-Guru',      url: 'https://www.datenschutz-guru.de/feed/', category: 'Recht & KI' },
-  { name: 'Haufe Recht',           url: 'https://www.haufe.de/recht/rss/alle-news.xml', category: 'Recht & KI' },
-  { name: 'CR-online',             url: 'https://www.cr-online.de/feed/', category: 'Recht & KI' },
+  { name: 'The Decoder',           url: 'https://the-decoder.de/feed/' },
+  { name: 'Heise KI',              url: 'https://www.heise.de/thema/Kuenstliche-Intelligenz.xml' },
+  { name: 'heise Developer',       url: 'https://www.heise.de/developer/rss/news-atom.xml' },
+  { name: 'Heise Softwareentw.',   url: 'https://www.heise.de/thema/Softwareentwicklung.xml' },
+  { name: 't3n KI',                url: 'https://t3n.de/tag/kuenstliche-intelligenz/rss.xml' },
+  { name: 't3n Software-Entw.',    url: 'https://t3n.de/tag/software-entwicklung/rss.xml' },
+  { name: 'Golem.de',              url: 'https://www.golem.de/rss.php?feed=ATOM1.0' },
+  { name: 'MIT Tech Review DE',    url: 'https://www.technologyreview.de/feed/' },
+  { name: 'Dev-Insider',           url: 'https://www.dev-insider.de/rss/news.xml' },
+  { name: 'BigData-Insider',       url: 'https://www.bigdata-insider.de/rss/news.xml' },
+  { name: 'Google Deutschland',    url: 'https://blog.google/intl/de-de/feed/' },
+  { name: 'Microsoft DE',          url: 'https://news.microsoft.com/de-de/tag/agents/feed/' },
+  { name: 'ZDNet DE',              url: 'https://www.zdnet.de/feed/' },
+  { name: 'PC-Welt',               url: 'https://www.pcwelt.de/feed/' },
+  { name: 'Dataconomy DE',         url: 'https://dataconomy.com/de/feed/' },
 ];
 
 // ── KI-Relevanz-Filter ──
 function isRelevant(art) {
-  const title = art.title.toLowerCase();
+  const title   = art.title.toLowerCase();
   const excerpt = art.excerpt.toLowerCase();
   const KI_KEYWORDS = [
     'künstliche intelligenz','maschinelles lernen','sprachmodell','chatbot','automatisierung',
-    'generative ki','deep learning','neuronale','digitale transformation',
-    'ki-assistent','ki-agent','ki-tool','ki-plattform','ki-modell','ki-gestützt',
+    'generative ki','deep learning','neuronale',
+    'ki-assistent','ki-agent','ki-tool','ki-plattform','ki-modell','ki-gestützt','ki-funktion',
     'chatgpt','gpt-4','gpt-5','copilot','gemini','llama','mistral','grok','claude','perplexity',
-    'openai','anthropic','deepmind','hugging face','cohere','xai','mistral ai',
+    'openai','anthropic','deepmind','hugging face','cohere','mistral ai','deepseek','qwen',
     'large language model','llm','generative ai','foundation model','transformer',
-    'agentic','ai agent','ai tool','prompt','fine-tuning',
-    'automation','rpa','intelligente automatisierung','conversational ai',
+    'agentic','ai agent','ai tool','prompt','fine-tuning','open source modell','open-weight',
+    'automation','rpa','n8n','zapier','make.com','workflow','mcp','vibe coding','coding-assistent',
+    'cursor','codex','programmier','entwickler',
   ];
   if (/\bki\b/.test(title) || /\bai\b/.test(title)) return true;
   if (KI_KEYWORDS.some(kw => title.includes(kw))) return true;
   if (/\bki\b/.test(excerpt) || /\bai\b/.test(excerpt)) return true;
   if (KI_KEYWORDS.some(kw => excerpt.includes(kw))) return true;
   return false;
+}
+
+// ── Ausschluss-Filter: keine Finanzen, Börse, Politik, Polemik ──
+const EXCLUDE_KEYWORDS = [
+  // Finanzen & Börse
+  'aktie','börse','börsengang','ipo','dax','nasdaq','dow jones','kursziel','aktienkurs','anleger',
+  'investor','investition','finanzierungsrunde','finanzierung','milliardenbewertung','bewertet mit',
+  'quartalszahlen','quartal','umsatz','gewinnwarnung','dividende','übernahme','fusion','kryptowährung',
+  'bitcoin','bank','versicherung','fintech','rendite','marktkapitalisierung','blase',
+  // Politik & Geopolitik
+  'trump','biden','putin','xi jinping','regierung','bundesregierung','minister','wahl','wahlkampf',
+  'partei','afd','cdu','spd','grüne','fdp','krieg','militär','rüstung','sanktion','zölle','zoll ',
+  'handelsstreit','exportkontrolle','exportverbot','geopolitik','china-','ukraine','russland','israel',
+  'gaza','nato','bundeswehr','pentagon','geheimdienst',
+  // Polemik, Klagen, Skandale
+  'klage','verklagt','gericht','prozess gegen','skandal','streit','vorwurf','vorwürfe','kritik an',
+  'entlassung','entlassungen','stellenabbau','jobverlust','job-killer','kündigung',
+  // Werbung / Veranstaltungshinweise
+  'heise-angebot','anzeige','sponsored','rabatt','deal:','schnäppchen',
+];
+// Treffer nur am Wortanfang (damit z. B. "Datenbank" nicht wegen "bank" fliegt)
+const EXCLUDE_RE = new RegExp('(^|[^a-z0-9äöüß])(' +
+  EXCLUDE_KEYWORDS.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'i');
+const MAX_AGE_DAYS = 21;
+function isExcluded(art) {
+  const text = (art.title + ' ' + art.excerpt).toLowerCase();
+  return EXCLUDE_RE.test(text);
+}
+
+function isRecent(art) {
+  return Date.now() - new Date(art.date).getTime() <= MAX_AGE_DAYS * 24 * 3600 * 1000;
+}
+
+// ── Fallback-Kategorie per Stichwort (falls Gemini ausfällt) ──
+function guessCategory(art) {
+  const t = (art.title + ' ' + art.excerpt).toLowerCase();
+  if (/(agent|automatisier|automation|workflow|n8n|zapier|rpa|\bmcp\b)/.test(t)) return CATEGORIES.A;
+  if (/(entwickler|programmier|coding|code|developer|github|api|sdk|framework|python|javascript)/.test(t)) return CATEGORIES.D;
+  if (/(studie|forscher|forschung|paper|benchmark|fraunhofer|universität)/.test(t)) return CATEGORIES.F;
+  if (/(modell|gpt-|gemini \d|claude|llama|mistral|deepseek|qwen|veröffentlicht|release)/.test(t)) return CATEGORIES.M;
+  return CATEGORIES.T;
 }
 
 // ── Sprachfilter: nur deutsche Artikel ──
@@ -151,7 +139,7 @@ function parseRSS(xml, source) {
   const items = [];
   const re = /<(item|entry)[^>]*>([\s\S]*?)<\/(item|entry)>/g;
   let match;
-  while ((match = re.exec(xml)) && items.length < 5) {
+  while ((match = re.exec(xml)) && items.length < 10) {
     const c = match[2];
     const title = stripHtml(extract(c, 'title'));
     const link = extractLink(c);
@@ -171,7 +159,7 @@ function parseRSS(xml, source) {
         excerpt: stripHtml(desc).slice(0, 250),
         date: date ? new Date(date).toISOString() : new Date().toISOString(),
         source: source.name,
-        category: source.category,
+        category: '',
         score: 0,
       });
     }
@@ -223,31 +211,42 @@ async function scoreWithGemini(articles) {
     const batchNr = Math.floor(i / BATCH) + 1;
 
     const liste = batch.map((a, idx) =>
-      `${idx + 1}. [${a.category}] "${a.title}"\n   ${a.excerpt.slice(0, 150)}`
+      `${idx + 1}. "${a.title}"\n   ${a.excerpt.slice(0, 200)}`
     ).join('\n\n');
 
-    const prompt = `Du bist Chefredakteur einer KI-Lernplattform für deutschsprachige Fach- und Führungskräfte.
+    const prompt = `Du bist Redakteur eines News-Feeds für einen KI-Kurs. Die Teilnehmenden lernen, was KI kann,
+welche neuen Modelle und Tools es gibt und wie man KI in Softwareentwicklung und Automatisierung einsetzt.
+Der Feed soll rein informativ und sachlich sein.
 
-WICHTIG: Wähle NUR deutschsprachige Artikel. Vergib 0 für englischsprachige Artikel.
+Bewerte jeden Artikel von 0 bis 10 und ordne ihn einer Kategorie zu.
 
-Bewerte jeden Artikel von 0 bis 10. Vergib hohe Punktzahlen wenn:
-- Der Artikel auf Deutsch verfasst ist UND echte, aktuelle KI-News enthält (neue Modelle, Partnerschaften, Produkte, Studien)
-- Es für deutschsprachige Berufstätige relevant ist, die KI im Arbeitsalltag einsetzen wollen
-- Bei Finance: Bezug zu KI, Fintech, digitaler Transformation in Banken/Versicherungen
-- Bei Marketing/Sales/CRM: Bezug zu KI-Tools, Automatisierung, modernen Sales-Methoden
-- Bei HR & Future of Work: KI im Personalwesen, Recruiting, New Work, Weiterbildung
-- Bei Recht & KI: KI-Regulierung, DSGVO, EU AI Act, Datenschutz
+HOHE Punktzahl (7–10) nur für:
+- Neue KI-Modelle oder Modell-Updates (z. B. neue GPT-, Claude-, Gemini-, Llama-, Mistral-Versionen)
+- Neue KI-Tools, Software, Apps oder neue Funktionen bestehender KI-Produkte
+- KI in der Softwareentwicklung (Coding-Assistenten, Frameworks, APIs, SDKs, Open-Source-Projekte)
+- Automatisierung, KI-Agenten, Workflows, Integrationen (z. B. MCP, n8n, Zapier)
+- Verständlich erklärte Forschung, Benchmarks, Techniken (z. B. RAG, Fine-Tuning, Prompting)
+- Praktische Anleitungen oder Erklärstücke, aus denen man etwas über KI lernen kann
 
-Vergib niedrige Punktzahlen (0–3) für:
-- Englischsprachige Artikel (immer 0)
-- Allgemeine Unternehmens-PR ohne echten Informationswert
-- Clickbait oder oberflächliche Inhalte
-- Keine erkennbare Relevanz für KI oder digitale Transformation
+0 Punkte (immer, auch wenn KI erwähnt wird) für:
+- Finanzen, Börse, Aktien, Investitionen, Finanzierungsrunden, Unternehmensbewertungen, Umsätze, Übernahmen
+- Politik, Geopolitik, Regierungen, Wahlen, Regulierungsstreit, Handelskonflikte, Militär
+- Polemik, Meinungsstücke, Skandale, Klagen, Streit zwischen Personen/Firmen, Kontroversen
+- Jobverlust-/Angst-Debatten, Clickbait, reine Unternehmens-PR ohne Informationswert
+- Englischsprachige Artikel oder Artikel ohne echten KI-/Software-Bezug
+
+Kategorien:
+M = Neue Modelle
+T = KI-Tools & Features
+D = Softwareentwicklung
+A = Automatisierung & Agenten
+F = Forschung & Grundlagen
 
 Artikel:
 ${liste}
 
-Antworte NUR mit den Zahlen (0-10), eine pro Zeile, in der gleichen Reihenfolge. Keine Erklärungen.`;
+Antworte NUR mit einer Zeile pro Artikel im Format "Punktzahl;Kategorie" (z. B. "8;M"),
+in der gleichen Reihenfolge. Keine Erklärungen.`;
 
     try {
       const res = await fetch(url, {
@@ -271,18 +270,22 @@ Antworte NUR mit den Zahlen (0-10), eine pro Zeile, in der gleichen Reihenfolge.
 
       const data = await res.json();
       const text = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
-      const scores = text.trim().split('\n')
-        .map(s => parseInt(s.trim(), 10))
-        .filter(n => !Number.isNaN(n));
+      // Format pro Zeile: "Punktzahl;Kategorie" (z. B. "8;M")
+      const lines = text.trim().split('\n').map(l => l.trim()).filter(l => /^\d+/.test(l));
 
-      if (scores.length === 0) {
+      if (lines.length === 0) {
         // Antwort ohne verwertbare Zahlen (z. B. leerer Text bei Token-Limit)
         const finish = data.candidates?.[0]?.finishReason || 'unbekannt';
         console.error(`  ⚠️ Gemini ohne Bewertungen (Batch ${batchNr}, finishReason=${finish})`);
         batch.forEach(a => scored.push({ ...a, score: null }));
         failedBatches++;
       } else {
-        batch.forEach((a, idx) => scored.push({ ...a, score: scores[idx] ?? 0 }));
+        batch.forEach((a, idx) => {
+          const [rawScore, rawCat] = (lines[idx] || '0').split(';');
+          const score = parseInt(rawScore, 10) || 0;
+          const category = CATEGORIES[(rawCat || '').trim().toUpperCase()] || guessCategory(a);
+          scored.push({ ...a, score, category });
+        });
         okBatches++;
         console.log(`  Batch ${batchNr} bewertet (${batch.length} Artikel)`);
       }
@@ -320,10 +323,10 @@ async function main() {
   }
 
   // Nur deutsche UND KI-relevante Artikel weiterverarbeiten
-  const deutscheArtikel = allArticles.filter(isGerman).filter(isRelevant);
+  const deutscheArtikel = allArticles.filter(isGerman).filter(isRecent).filter(isRelevant).filter(a => !isExcluded(a));
 
   console.log(`\n📊 Ergebnis: ${success} Quellen geladen, ${failed} fehlgeschlagen`);
-  console.log(`📰 Insgesamt ${allArticles.length} Artikel gesammelt, davon ${deutscheArtikel.length} auf Deutsch`);
+  console.log(`📰 Insgesamt ${allArticles.length} Artikel gesammelt, davon ${deutscheArtikel.length} relevant (deutsch, aktuell, KI-Bezug, ohne Finanzen/Politik)`);
   console.log('\n🤖 Gemini bewertet die Artikel...\n');
 
   const { scored, okBatches, failedBatches } = await scoreWithGemini(deutscheArtikel);
@@ -342,7 +345,7 @@ async function main() {
 
   // Nur echt bewertete Artikel (score ist eine Zahl) über der Schwelle
   const top = deduped
-    .filter(a => typeof a.score === 'number' && a.score >= 5)
+    .filter(a => typeof a.score === 'number' && a.score >= 6)
     .sort((a, b) => b.score - a.score || new Date(b.date) - new Date(a.date));
 
   // ══════════════════════════════════════════════════════════════
@@ -377,7 +380,8 @@ async function main() {
   }
 
   // ── Normalfall: KI-Bewertung ok -> kuratierte Liste schreiben ──
-  const categories = ['KI & Tech', 'Finance & Banking', 'Marketing, Vertrieb & Service', 'HR & Future of Work', 'Recht & KI'];
+  // Mischung über alle Kategorien sicherstellen
+  const categories = Object.values(CATEGORIES);
   const selected = [];
   const used = new Set();
 
